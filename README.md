@@ -101,9 +101,9 @@ basic/
 
 ## Advanced Premise
 
-Extend your Basic game so that it uses a **real 52-card deck** instead of generating random numbers from `1` to `10`.
+Extend your Basic game so that it uses a **real 52-card deck** instead of generating random numbers from `1` to `10`. Your 52-card deck will be represented by a list containing 52 values that represent the cards found in a deck.
 
-The player and dealer should draw cards from the same deck. Once a card is drawn, it must be removed from the deck so that the same card cannot be drawn again during that round.
+The player and dealer should "draw cards" from the same list. Once a card is "drawn", it must be removed from the list so that the same card cannot be drawn again during that round.
 
 Keep the Circuit Playground controls and scoring system from the Basic version.
 
@@ -117,7 +117,7 @@ The gameplay rules remain the same as the Basic version:
 - The dealer hits until reaching at least `17`.
 - A normal win is worth **1 point**.
 - Reaching exactly `21` is worth **2 points**.
-- A tie is worth **0 points**.
+- A tie or loss is worth **0 points**.
 
 The Advanced version changes how card values work:
 
